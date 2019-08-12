@@ -7,6 +7,7 @@ A: The Obj is hardcoded in this repo. Your object-file must be named i5.obj!
 Q: I got an Error "ERROR: Can't open material file"
 A: The Material-File is named in the object-file. Just edit the File and correct the name.
 
-
+Q: I giot "undefined Symbol" Messages
+A: These are mostly signs of missing Libraries. Read "System requirements" in the Wiki
 
 
