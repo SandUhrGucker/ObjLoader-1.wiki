@@ -1,0 +1,12 @@
+Q: I got an Error "arguments to dbus_message_new_method_call() were incorrect" or "D-Bus not built"
+A: Try to compile as root fixed that for me.
+
+Q: I got an Error "ERROR: Can't open: i5.obj"
+A: The Obj is hardcoded in this repo. Your object-file must be named i5.obj!
+
+Q: I got an Error "ERROR: Can't open material file"
+A: The Material-File is named in the object-file. Just edit the File and correct the name.
+
+
+
+
